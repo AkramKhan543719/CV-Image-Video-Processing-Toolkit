@@ -805,7 +805,7 @@ development is used for integration and feature branches are used for
 individual development tasks.
 
 Author
-Akram Khan
+**Pathan Mohammed Akram Khan**
 
 Computer Science & Engineering
 Artificial Intelligence & Machine Learning
@@ -814,16 +814,4 @@ License
 This project is intended for educational, experimental, and development
 purposes.
 
-One important recommendation before you push
-For a professional GitHub repository, don't commit actual .mp4, .jpg, extracted frames, or generated reports. Your .gitignore should keep those local.
 
-Your GitHub repository should primarily contain:
-
-text
-CV-Image-Video-Processing-Toolkit/
-│
-├── src/
-├── main.py
-├── requirements.txt
-├── README.md
-└── .gitignore
