@@ -1,0 +1,35 @@
+
+============================================================
+                 IMAGE QUALITY REPORT
+============================================================
+
+Image Path        : C:\Users\PathanMohammedAkramK\OneDrive - Proglint\Desktop\CV-Image-Video-Processing-Toolkit\input\b709c9f9774f0f3e7b7ce22d40d9535c.jpg
+
+Image Resolution  : 1024 x 1024
+
+------------------------------------------------------------
+BRIGHTNESS ANALYSIS
+------------------------------------------------------------
+
+Brightness Score  : 88.97
+Brightness Status : NORMAL
+
+------------------------------------------------------------
+BLUR ANALYSIS
+------------------------------------------------------------
+
+Blur Score        : 2616.61
+Blur Status       : SHARP
+
+------------------------------------------------------------
+OVERALL ASSESSMENT
+------------------------------------------------------------
+
+Overall Quality   : GOOD
+
+Recommendation:
+Image quality is suitable for further computer vision processing.
+
+============================================================
+                    END OF REPORT
+============================================================
