@@ -805,7 +805,7 @@ development is used for integration and feature branches are used for
 individual development tasks.
 
 Author
-Pathan Mohammed Akram Khan
+**Pathan Mohammed Akram Khan**
 
 Computer Science & Engineering
 Artificial Intelligence & Machine Learning
@@ -813,4 +813,5 @@ Artificial Intelligence & Machine Learning
 License
 This project is intended for educational, experimental, and development
 purposes.
+
 
